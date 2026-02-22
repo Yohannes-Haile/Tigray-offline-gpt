@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Env files
+backend/.env
+
+# Local data
+backend/data/chroma/
+backend/data/pdfs/
+
+# Electron/Vite
+**/dist/
+**/dist-electron/
+**/release/
+**/node_modules/
+
+# Logs
+*.log
