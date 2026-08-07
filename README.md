@@ -1,4 +1,4 @@
-# Tigray Offline-GPT
+#Offline-GPT
 
 Offline RAG chatbot for education using local PDFs, ChromaDB, and a local LLM via Ollama.
 
